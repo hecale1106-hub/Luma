@@ -185,7 +185,7 @@ class $modify(TBPlayer, PlayerObject) {
             PlayerObject::update(dt);
             return;
         }
-        tb::g_tainted = true;
+        
         core.observe(index, ticksNow(layer), snapshot(this));
 
         int mode = modeOf(this);
