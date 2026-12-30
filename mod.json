@@ -1,0 +1,24 @@
+{
+    "geode": "6.2.0",
+    "gd": {
+        "android": "2.2091",
+        "win": "2.2091"
+    },
+    "id": "after.tick-buffer",
+    "name": "Tick Buffer",
+    "version": "v1.1.1",
+    "developer": "after",
+    "description": "Buffer de inputs para práctica: conserva clics tempranos y deja que Geometry Dash guarde sus registros normales.",
+    "settings": {
+        "accent": {
+            "type": "color",
+            "name": "Color",
+            "default": "#35d9e6"
+        },
+        "effects": {
+            "type": "bool",
+            "name": "Efecto al salvar un clic",
+            "default": true
+        }
+    }
+}
